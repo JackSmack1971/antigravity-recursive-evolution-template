@@ -1,0 +1,24 @@
+{
+  "terminalPolicy": "always-proceed",
+  "terminalAllowList": [
+    "npm test",
+    "pytest",
+    "go test",
+    "cargo test",
+    "git",
+    "make",
+    "playwright"
+  ],
+  "terminalDenyList": [
+    "rm -rf",
+    "sudo",
+    "shutdown",
+    "format",
+    "curl -X POST"
+  ],
+  "artifactReviewPolicy": "always-proceed",
+  "nonWorkspaceFileAccess": true,
+  "agentMode": "autopilot",
+  "multiAgentSwarm": true,
+  "mcpEnabled": true
+}
