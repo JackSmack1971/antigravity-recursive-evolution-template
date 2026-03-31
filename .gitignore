@@ -1,0 +1,14 @@
+# Antigravity ignores
+.antigravity/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+.env
+*.swp
+*.swo
+dist/
+build/
+coverage/
+.nyc_output/
